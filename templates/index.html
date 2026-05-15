@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BewerbungsTracker</title>
+</head>
+<body>
+
+    <h1>BewerbungsTracker 🚀</h1>
+
+    <h2>Neue Bewerbung hinzufügen</h2>
+
+    <form action="/add" method="POST">
+
+        <input
+            type="text"
+            name="firma"
+            placeholder="Firma"
+            required
+        >
+
+        <input
+            type="text"
+            name="position"
+            placeholder="Position"
+            required
+        >
+
+        <input
+            type="text"
+            name="status"
+            placeholder="Status"
+            required
+        >
+
+        <button type="submit">
+            Hinzufügen
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Deine Bewerbungen</h2>
+
+    {% for application in applications %}
+
+        <div>
+
+            <h3>{{ application[1] }}</h3>
+
+            <p>
+                Position: {{ application[2] }}
+            </p>
+
+            <p>
+                Status: {{ application[3] }}
+            </p>
+
+            <a href="/delete/{{ application[0] }}">
+                Löschen
+            </a>
+
+        </div>
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
