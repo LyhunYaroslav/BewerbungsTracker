@@ -49,3 +49,35 @@ bewerbungs-tracker/
 │
 ├── static/
 │   └── style.css
+
+---
+
+## ⚙️ Installation
+
+### Repository klonen
+
+```bash
+git clone https://github.com/LyhunYaroslav/bewerbungs-tracker.git
+cd bewerbungs-tracker
+
+### Virtuelle Umgebung erstellen
+```bash
+python -m venv venv
+
+### Virtuelle Umgebung aktivieren
+```bash
+source venv/bin/activate
+
+### Abhängigkeiten installieren
+```bash
+pip install -r requirements.txt
+
+### Projekt starten
+```bash
+python app.py
+
+### Anwendung öffnen
+
+Danach im Browser öffnen:
+```bash
+http://127.0.0.1:5000
