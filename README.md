@@ -49,6 +49,7 @@ bewerbungs-tracker/
 │
 ├── static/
 │   └── style.css
+```
 
 ---
 
@@ -61,15 +62,11 @@ git clone https://github.com/LyhunYaroslav/bewerbungs-tracker.git
 cd bewerbungs-tracker
 ```
 
----
-
 ### Virtuelle Umgebung erstellen
 
 ```bash
 python -m venv venv
 ```
-
----
 
 ### Virtuelle Umgebung aktivieren
 
@@ -85,23 +82,17 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
----
-
 ### Abhängigkeiten installieren
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
-
 ### Projekt starten
 
 ```bash
 python app.py
 ```
-
----
 
 ## 🌐 Anwendung öffnen
 
